@@ -1,270 +1,295 @@
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a name="readme-top"></a>
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
-
-
-
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-
-
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-  </a>
-
-  <h3 align="center">Best-README-Template</h3>
-
-  <p align="center">
-    An awesome README template to jumpstart your projects!
-    <br />
-    <a href="https://github.com/othneildrew/Best-README-Template"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/othneildrew/Best-README-Template">View Demo</a>
-    ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/othneildrew/Best-README-Template/issues">Request Feature</a>
-  </p>
-</div>
-
-
-
-<!-- TABLE OF CONTENTS -->
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">About The Project</a>
-      <ul>
-        <li><a href="#built-with">Built With</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Getting Started</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
-      </ul>
-    </li>
-    <li><a href="#usage">Usage</a></li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contributing">Contributing</a></li>
-    <li><a href="#license">License</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a href="#acknowledgments">Acknowledgments</a></li>
-  </ol>
-</details>
-
-
-
-<!-- ABOUT THE PROJECT -->
-## About The Project
-
-[![Product Name Screen Shot][product-screenshot]](https://example.com)
-
-There are many great README templates available on GitHub; however, I didn't find one that really suited my needs so I created this enhanced one. I want to create a README template so amazing that it'll be the last one you ever need -- I think this is it.
-
-Here's why:
-* Your time should be focused on creating something amazing. A project that solves a problem and helps others
-* You shouldn't be doing the same tasks over and over like creating a README from scratch
-* You should implement DRY principles to the rest of your life :smile:
-
-Of course, no one template will serve all projects since your needs may be different. So I'll be adding more in the near future. You may also suggest changes by forking this repo and creating a pull request or opening an issue. Thanks to all the people have contributed to expanding this template!
-
-Use the `BLANK_README.md` to get started.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-### Built With
-
-This section should list any major frameworks/libraries used to bootstrap your project. Leave any add-ons/plugins for the acknowledgements section. Here are a few examples.
-
-* [![Next][Next.js]][Next-url]
-* [![React][React.js]][React-url]
-* [![Vue][Vue.js]][Vue-url]
-* [![Angular][Angular.io]][Angular-url]
-* [![Svelte][Svelte.dev]][Svelte-url]
-* [![Laravel][Laravel.com]][Laravel-url]
-* [![Bootstrap][Bootstrap.com]][Bootstrap-url]
-* [![JQuery][JQuery.com]][JQuery-url]
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- GETTING STARTED -->
-## Getting Started
-
-This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
-
-### Prerequisites
-
-This is an example of how to list things you need to use the software and how to install them.
-* npm
-  ```sh
-  npm install npm@latest -g
-  ```
-
-### Installation
-
-_Below is an example of how you can instruct your audience on installing and setting up your app. This template doesn't rely on any external dependencies or services._
-
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-   ```sh
-   git clone https://github.com/your_username_/Project-Name.git
-   ```
-3. Install NPM packages
-   ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
-   ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- USAGE EXAMPLES -->
-## Usage
-
-Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
-
-_For more examples, please refer to the [Documentation](https://example.com)_
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ROADMAP -->
-## Roadmap
-
-- [x] Add Changelog
-- [x] Add back to top links
-- [ ] Add Additional Templates w/ Examples
-- [ ] Add "components" document to easily copy & paste sections of the readme
-- [ ] Multi-language Support
-    - [ ] Chinese
-    - [ ] Spanish
-
-See the [open issues](https://github.com/othneildrew/Best-README-Template/issues) for a full list of proposed features (and known issues).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTRIBUTING -->
-## Contributing
-
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- LICENSE -->
-## License
-
-Distributed under the MIT License. See `LICENSE.txt` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTACT -->
-## Contact
-
-Your Name - [@your_twitter](https://twitter.com/your_username) - email@example.com
-
-Project Link: [https://github.com/your_username/repo_name](https://github.com/your_username/repo_name)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-Use this space to list resources you find helpful and would like to give credit to. I've included a few of my favorites to kick things off!
-
-* [Choose an Open Source License](https://choosealicense.com)
-* [GitHub Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet)
-* [Malven's Flexbox Cheatsheet](https://flexbox.malven.co/)
-* [Malven's Grid Cheatsheet](https://grid.malven.co/)
-* [Img Shields](https://shields.io)
-* [GitHub Pages](https://pages.github.com)
-* [Font Awesome](https://fontawesome.com)
-* [React Icons](https://react-icons.github.io/react-icons/search)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/othneildrew/Best-README-Template.svg?style=for-the-badge
-[contributors-url]: https://github.com/othneildrew/Best-README-Template/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/othneildrew/Best-README-Template.svg?style=for-the-badge
-[forks-url]: https://github.com/othneildrew/Best-README-Template/network/members
-[stars-shield]: https://img.shields.io/github/stars/othneildrew/Best-README-Template.svg?style=for-the-badge
-[stars-url]: https://github.com/othneildrew/Best-README-Template/stargazers
-[issues-shield]: https://img.shields.io/github/issues/othneildrew/Best-README-Template.svg?style=for-the-badge
-[issues-url]: https://github.com/othneildrew/Best-README-Template/issues
-[license-shield]: https://img.shields.io/github/license/othneildrew/Best-README-Template.svg?style=for-the-badge
-[license-url]: https://github.com/othneildrew/Best-README-Template/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/othneildrew
-[product-screenshot]: images/screenshot.png
-[Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
-[Next-url]: https://nextjs.org/
-[React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
-[React-url]: https://reactjs.org/
-[Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
-[Vue-url]: https://vuejs.org/
-[Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
-[Angular-url]: https://angular.io/
-[Svelte.dev]: https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00
-[Svelte-url]: https://svelte.dev/
-[Laravel.com]: https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white
-[Laravel-url]: https://laravel.com
-[Bootstrap.com]: https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white
-[Bootstrap-url]: https://getbootstrap.com
-[JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
-[JQuery-url]: https://jquery.com 
+# Beagle_Temperature (2023)
+
+**Driver de kernel Linux a nivel de registros (I2C2 + BMP280) y servidor web multiproceso en C para BeagleBone Black (TI Sitara AM335x) — Proyecto académico 2023.**
+
+[![Platform](https://img.shields.io/badge/Platform-BeagleBone%20Black%20(AM335x)-orange?style=flat-square)](https://beagleboard.org/black)
+[![Language](https://img.shields.io/badge/Language-C%20(Kernel%20%26%20POSIX)-00599C?style=flat-square&logo=c&logoColor=white)](https://github.com/jcostasuarez/Beagle_Temperature)
+[![Kernel](https://img.shields.io/badge/Linux%20Kernel-4.19.94--ti--r42-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org/)
+[![Sensor](https://img.shields.io/badge/Sensor-Bosch%20BMP280%20(I2C2)-2ea44f?style=flat-square)](https://www.bosch-sensortec.com/products/environmental-sensors/pressure-sensors/bmp280/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE.md)
+
+---
+
+## Descripción
+
+**Beagle_Temperature** es un sistema embebido de adquisición y monitoreo de temperatura desarrollado sobre **BeagleBone Black** con Linux embebido para la cátedra **Técnicas Digitales III (TD3)** de la **UTN FRBA**.
+
+En lugar de utilizar el subsistema `i2c-core` estándar de Linux, el proyecto implementa desde cero un **módulo de kernel (`bmp280_sitara.ko`)** que toma el control directo del periférico **I2C2 del SoC AM335x** mediante `ioremap`, manejo de interrupciones de hardware, `mutex` y `completions`, exponiendo las mediciones compensadas del sensor **Bosch BMP280** como un *character device* en `/dev/bmp280_sitara`.
+
+En espacio de usuario, un **servidor HTTP concurrente escrito en C** lee periódicamente el dispositivo, almacena un historial en **memoria compartida System V** sincronizada con un **semáforo POSIX**, y sirve una interfaz web con gráfico en tiempo real usando **Chart.js**.
+
+---
+
+## Arquitectura del sistema
+
+```mermaid
+flowchart TD
+    subgraph HW["Hardware"]
+        BMP["Sensor Bosch BMP280 (I2C 0x76)"]
+        BUS["Bus I2C2 — P9.19 (SCL) / P9.20 (SDA)"]
+        BMP <--> BUS
+    end
+
+    subgraph KS["Kernel Space — Linux 4.19 (AM335x)"]
+        DT["Device Tree (am335x-boneblack.dtb)<br/>Nodo i2c_td3@4819c000 · compatible: bmp280_sitara"]
+        I2C["Driver I2C2 Sitara (i2c_sitara.c)<br/>ioremap · Pinmux · CM_PER · IRQ · Mutex · Completion"]
+        DRV["Driver BMP280 (bmp280.c + driver.c)<br/>Chip ID · Calibración dig_T1..T3 · Compensación"]
+        CDEV["Character Device (bmp280_cdevice.c)<br/>/dev/bmp280_sitara (clase: temp)"]
+
+        DT -.->|of_match / probe + IRQ 30| DRV
+        BUS <--> I2C
+        I2C <--> DRV
+        DRV <--> CDEV
+    end
+
+    subgraph US["User Space — Servidor Web en C"]
+        PROD["Proceso Productor (fork)<br/>Lee /dev/bmp280_sitara cada 1 s"]
+        SHM["Memoria Compartida SysV (key 0x123)<br/>Buffer FIFO de 20 muestras + Semáforo POSIX"]
+        HTTP["Servidor TCP/HTTP (puerto 8090)<br/>fork() por cada cliente conectado"]
+        WEB["Navegador Web<br/>HTML/CSS + Chart.js + GET /GetData (JSON)"]
+
+        CDEV -->|read()| PROD
+        PROD -->|buffer_put| SHM
+        SHM -->|buffer_avg / get| HTTP
+        HTTP <-->|HTTP/1.1| WEB
+    end
+```
+
+---
+
+## Características principales
+
+### Driver de kernel (`driver/`)
+- **Platform Driver con Device Tree**: se vincula mediante `of_match_table` al nodo `i2c_td3@4819c000` (`compatible = "bmp280_sitara"`), tomando el control del periférico I2C2 (`0x4819C000`) y su línea de interrupción (`IRQ 30`).
+- **Control bare-metal del periférico I2C2 del AM335x**:
+  - Configuración directa del **Control Module** (`0x44E10000`) para multiplexar los pines de `I2C2_SDA` y `I2C2_SCL`.
+  - Habilitación del clock periférico en **CM_PER** (`0x44E00000`, offset `0x44`).
+  - Transacciones I2C **dirigidas por interrupciones** (`XRDY`, `RRDY`, `ARDY`, `NACK`, `AL`) con exclusión mutua (`mutex`) y sincronización bloqueante con timeout (`wait_for_completion_interruptible_timeout`).
+- **Manejo completo del sensor BMP280**:
+  - Verificación de `CHIP_ID` (`0x58`), *soft reset* (`0xB6`) y lectura de coeficientes de calibración de fábrica (`dig_T1`, `dig_T2`, `dig_T3`).
+  - Configuración en **Normal Mode** (oversampling de temperatura `1x`, presión `4x`, *standby* `1 ms`, filtro IIR coeficiente `16`) al abrir el dispositivo y paso a **Sleep Mode** al cerrarlo.
+  - Lectura de temperatura cruda de 20 bits y cálculo de temperatura compensada en **centésimas de °C** (ej.: `2450` = `24.50 °C`).
+- **Interfaz *Character Device***: expone `/dev/bmp280_sitara` implementando `open`, `read` y `release`.
+
+### Servidor Web en C (`webserver/`)
+- **Arquitectura multiproceso**:
+  - Un proceso hijo dedicado consulta `/dev/bmp280_sitara` cada 1 segundo y actualiza un buffer FIFO de las últimas **20 mediciones** (temperatura y tiempo transcurrido).
+  - El proceso padre acepta conexiones TCP (hasta `10` en cola) y crea un proceso hijo por cada petición HTTP.
+- **IPC seguro**: memoria compartida System V (`shmget`/`shmat`) protegida mediante semáforo POSIX con nombre (`sem_open`).
+- **Visualización web**: entrega HTML con el promedio actual en °C y °F, además de un gráfico de evolución temporal alimentado por un endpoint JSON (`/GetData`) renderizado con **Chart.js**.
+
+---
+
+## Conexión de hardware
+
+Conectar el módulo **BMP280** al header **P9** de la BeagleBone Black utilizando el bus **I2C2**:
+
+| Pin BMP280 | Pin BeagleBone Black | Señal / Registro AM335x | Descripción |
+| :--- | :--- | :--- | :--- |
+| `VCC` | `P9_03` o `P9_04` | `VDD_3V3B` | Alimentación 3.3 V |
+| `GND` | `P9_01` o `P9_02` | `DGND` | Masa |
+| `SCL` | `P9_19` | `UART1_RTSn` (`0x97C`) → `I2C2_SCL` | Reloj I2C2 (Mode 3, pull-up) |
+| `SDA` | `P9_20` | `UART1_CTSn` (`0x978`) → `I2C2_SDA` | Datos I2C2 (Mode 3, pull-up) |
+| `SDO` | `GND` | — | Selecciona dirección I2C `0x76` |
+| `CSB` | `VCC` (3.3 V) | — | Selecciona interfaz I2C |
+
+---
+
+## Estructura del repositorio
+
+```text
+Beagle_Temperature/
+├── Makefile                          # Targets de despliegue y conexión SSH con la placa
+├── LICENSE.md                        # Licencia MIT
+├── backup/
+│   ├── uEnv.txt                      # Configuración de U-Boot (kernel 4.19.94-ti-r42, dtb personalizado)
+│   └── device_tree_backup/           # Respaldo de archivos .dtb originales de la placa
+├── driver/
+│   ├── Makefile                      # Compilación e instalación del módulo de kernel bmp280_sitara.ko
+│   ├── device-tree/
+│   │   ├── Makefile                  # Compilación (.dts → .dtb) e instalación en /boot/dtbs/
+│   │   └── am335x-boneblack.dts      # Device Tree modificado con nodo i2c_td3@4819c000
+│   ├── inc/
+│   │   ├── bmp280.h                  # Registros, constantes y API del sensor BMP280
+│   │   ├── bmp280_cdevice.h          # Definiciones del character device (/dev/bmp280_sitara)
+│   │   ├── i2c_sitara.h              # Mapa de registros AM335x (I2C2, CM_PER, Control Module)
+│   │   ├── types.h                   # Tipos auxiliares
+│   │   └── utils.h                   # Helpers de manipulación de bits y polling
+│   └── src/
+│       ├── driver.c                  # Registro del platform_driver (init, exit, probe, remove)
+│       ├── i2c_sitara.c              # Implementación bare-metal I2C2 e ISR de interrupciones
+│       ├── bmp280.c                  # Inicialización, lectura y compensación del BMP280
+│       ├── bmp280_cdevice.c          # File operations (open, read, write, release)
+│       └── utils.c                   # Operaciones sobre registros y polling no bloqueante
+└── webserver/
+    ├── Makefile                      # Compilación y ejecución del servidor HTTP
+    ├── inc/
+    │   ├── server.h                  # Configuración del servidor TCP y timeouts
+    │   ├── server_client.h           # Manejo de solicitudes HTTP
+    │   ├── server_temp.h             # Interfaz de lectura del driver
+    │   └── buffer.h                  # Estructura de buffer FIFO en memoria compartida
+    ├── src/
+    │   ├── server.c                  # Proceso principal, socket TCP y fork de productor/clientes
+    │   ├── server_client.c           # Router HTTP, entrega de estáticos y generación de JSON
+    │   ├── server_temp.c             # Lectura de /dev/bmp280_sitara y conversión a °C
+    │   └── buffer.c                  # Gestión de shmget/shmat y semáforo POSIX
+    └── public/
+        ├── html/header.html          # Vista principal con gráfico Chart.js
+        ├── css/style.css             # Estilos de la interfaz web
+        └── image/logo-utn-frba.png   # Logo institucional
+```
+
+---
+
+## Requisitos previos
+
+### En la BeagleBone Black
+- Imagen Debian para BeagleBone Black (probado con kernel **`4.19.94-ti-r42`**).
+- Headers del kernel instalados (`/lib/modules/$(uname -r)/build`).
+- Herramientas de compilación: `gcc`, `make`, `device-tree-compiler` (`dtc`).
+
+```bash
+sudo apt-get update
+sudo apt-get install -y build-essential linux-headers-$(uname -r) device-tree-compiler
+```
+
+### En la PC host (opcional, para despliegue por SSH/USB)
+- Conexión USB con la BeagleBone Black en la IP por defecto `192.168.7.2`.
+- `sshpass` (utilizado por los targets `copy_to_board`, `connect_to_board` y `open_dmesg_board`).
+
+---
+
+## Instalación y uso
+
+### 1. Clonar el repositorio (en la BeagleBone Black o en la PC host)
+
+```bash
+git clone https://github.com/jcostasuarez/Beagle_Temperature.git
+cd Beagle_Temperature
+```
+
+> Si trabajás desde una PC host conectada por USB, podés transferir el proyecto con `make copy_to_board` (copia el repositorio a `/home/debian/tp_td3`).
+
+### 2. Compilar e instalar el Device Tree
+
+Primero realizá una copia de seguridad del `.dtb` actual, compilá el `am335x-boneblack.dts` modificado e instalalo en `/boot/dtbs/$(uname -r)/`:
+
+```bash
+cd driver/device-tree
+make backup
+make all
+```
+
+Verificá que `/boot/uEnv.txt` incluya la selección del Device Tree compilado (podés usar `backup/uEnv.txt` como referencia):
+
+```ini
+dtb=am335x-boneblack.dtb
+```
+
+Reiniciá la placa para aplicar el nuevo Device Tree:
+
+```bash
+sudo reboot
+```
+
+### 3. Compilar y cargar el driver de kernel
+
+```bash
+cd driver
+make
+make install_module
+```
+
+Esto compila `bmp280_sitara.ko`, inserta el módulo con `insmod` y otorga permisos `666` a `/dev/bmp280_sitara`.
+
+Para verificar que el *probe* y el registro del dispositivo fueron exitosos:
+
+```bash
+dmesg | tail -n 30
+```
+
+Para probar una lectura directa desde la consola (devuelve la temperatura en centésimas de °C):
+
+```bash
+make read
+# Equivalente a: sudo cat /dev/bmp280_sitara
+```
+
+### 4. Compilar y ejecutar el servidor web
+
+> **Importante:** el servidor debe ejecutarse desde el directorio `webserver/` para resolver correctamente las rutas relativas a `public/`.
+
+```bash
+cd ../webserver
+make
+```
+
+El target por defecto compila `bin/webserver` y lo inicia automáticamente en el puerto **`8090`**. También podés iniciarlo manualmente indicando otro puerto:
+
+```bash
+./bin/webserver 8090
+```
+
+Abrí en el navegador:
+
+```text
+http://192.168.7.2:8090
+```
+
+> **Nota sobre la IP del frontend:** `webserver/public/html/header.html` realiza el `fetch` hacia `http://192.168.7.2:8090/GetData`. Si accedés a la BeagleBone Black por Ethernet o con otra dirección IP/puerto, actualizá esa URL (o utilizá ruta relativa `/GetData`).
+
+### 5. Descargar el módulo de kernel
+
+```bash
+cd driver
+make remove_module
+```
+
+---
+
+## Endpoints HTTP
+
+| Método | Ruta | Content-Type | Descripción |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/` | `text/html` | Página principal con gráfico de temperatura y promedio en °C / °F |
+| `GET` | `/GetData` | `application/json` | Últimas 20 muestras de temperatura y marcas de tiempo en segundos |
+| `GET` | `/styles.css` | `text/css` | Hoja de estilos de la interfaz |
+| `GET` | `/logo-utn-frba.png` | `image/png` | Logo de la UTN FRBA |
+
+Ejemplo de respuesta de `GET /GetData`:
+
+```json
+{
+  "temp": [24.12, 24.15, 24.18, 24.20],
+  "time": [1.00, 2.01, 3.02, 4.03]
+}
+```
+
+---
+
+## Targets de `make` disponibles
+
+| Directorio | Comando | Acción |
+| :--- | :--- | :--- |
+| `/` (raíz) | `make copy_to_board` | Copia el proyecto a `/home/debian/tp_td3` vía `scp` |
+| `/` (raíz) | `make connect_to_board` | Abre una sesión SSH contra `debian@192.168.7.2` |
+| `/` (raíz) | `make open_dmesg_board` | Muestra `dmesg -wH` en vivo desde la placa |
+| `driver/` | `make` | Limpia y compila el módulo `bmp280_sitara.ko` |
+| `driver/` | `make device_tree` | Compila e instala `am335x-boneblack.dtb` |
+| `driver/` | `make install_module` | Inserta el módulo y asigna permisos a `/dev/bmp280_sitara` |
+| `driver/` | `make remove_module` | Remueve el módulo con `rmmod` |
+| `driver/` | `make read` | Lee una muestra directamente desde `/dev/bmp280_sitara` |
+| `webserver/` | `make` | Limpia, compila `bin/webserver` y lo ejecuta en el puerto `8090` |
+| `webserver/` | `make clean` | Elimina los directorios `bin/` y `obj/` |
+
+---
+
+## Autor y contexto académico
+
+- **Autor:** Juan Costa Suárez — [GitHub](https://github.com/jcostasuarez) · [LinkedIn](https://www.linkedin.com/in/jcostasuarez)
+- **Cátedra:** Técnicas Digitales III — UTN FRBA (2023)
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT** — ver [LICENSE.md](LICENSE.md) para más detalles.  
+*(El módulo de kernel declara `MODULE_LICENSE("Dual BSD/GPL")` por compatibilidad con símbolos del kernel Linux).*
