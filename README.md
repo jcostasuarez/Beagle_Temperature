@@ -36,8 +36,7 @@ flowchart TD
         DRV["Driver BMP280 (bmp280.c + driver.c)<br/>Chip ID · Calibración dig_T1..T3 · Compensación"]
         CDEV["Character Device (bmp280_cdevice.c)<br/>/dev/bmp280_sitara (clase: temp)"]
 
-        DT -.->|of_match / probe + IRQ 30| DRV
-        BUS <--> I2C
+        DT -.->|"of_match / probe + IRQ 30"| DRV
         I2C <--> DRV
         DRV <--> CDEV
     end
@@ -48,11 +47,13 @@ flowchart TD
         HTTP["Servidor TCP/HTTP (puerto 8090)<br/>fork() por cada cliente conectado"]
         WEB["Navegador Web<br/>HTML/CSS + Chart.js + GET /GetData (JSON)"]
 
-        CDEV -->|read()| PROD
-        PROD -->|buffer_put| SHM
-        SHM -->|buffer_avg / get| HTTP
-        HTTP <-->|HTTP/1.1| WEB
+        PROD -->|"buffer_put"| SHM
+        SHM -->|"buffer_avg / get"| HTTP
+        HTTP <-->|"HTTP/1.1"| WEB
     end
+
+    BUS <--> I2C
+    CDEV -->|"read()"| PROD
 ```
 
 ---
